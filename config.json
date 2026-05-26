@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "authpelete",
+        "uuid": 8111378,
+        "checksum": "q2w0tm"
+    },
+    "settings": {
+        "retries": 3,
+        "enabled": true,
+        "mode": "staging"
+    }
+}
